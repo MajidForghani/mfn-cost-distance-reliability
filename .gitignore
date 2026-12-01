@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+reruns/
+rebuilt_tables/
+rerun_tables/
+smoke_run/
