@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "When using this software or data, please cite the accompanying research article and this reproducibility package."
+title: "Exact reliability evaluation of multistate flow networks under simultaneous cost and distance constraints: computational reproducibility package"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Forghani-elahabad
+    given-names: Majid
+    orcid: "https://orcid.org/0000-0003-1691-7633"
+    affiliation: Federal University of ABC (UFABC)
+repository-code: "https://github.com/MajidForghani/mfn-cost-distance-reliability"

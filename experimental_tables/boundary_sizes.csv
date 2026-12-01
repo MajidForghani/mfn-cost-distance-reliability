@@ -1,0 +1,7 @@
+study,suite,planned,known,empty,singleton,output_2_9,output_10_99,output_100_999,output_1000_9999,output_10000_plus,median,maximum
+main,cost_only,75,75,0,45,20,6,4,0,0,1.0,363.0
+main,distance_only,127,123,1,1,20,41,26,22,12,98.0,604346.0
+main,general,262,237,42,61,35,42,37,20,0,4.0,9831.0
+main,joint_dag,577,569,92,108,110,104,70,57,28,7.0,604346.0
+ablation,general,70,66,20,19,13,4,6,4,0,1.0,4833.0
+ablation,joint_dag,86,83,25,22,8,12,7,3,6,1.0,555235.0

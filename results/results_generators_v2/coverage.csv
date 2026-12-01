@@ -1,0 +1,4 @@
+study,suite,method,planned,solved,timeout,error,incomplete,mismatch
+generators,generator,cat,23,23,0,0,0,0
+generators,generator,fb,23,23,0,0,0,0
+generators,generator,knuth-q,23,23,0,0,0,0

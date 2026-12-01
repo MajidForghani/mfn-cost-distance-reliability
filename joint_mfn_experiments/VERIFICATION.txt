@@ -1,0 +1,11 @@
+Verification of the distributed Version 2 implementation and archived full studies
+
+57,344 bounded systems, 1,111,111 solutions per generator: ordered outputs and delta callbacks agree.
+200 network scenarios, 3,192 algorithm/reference comparisons, 5,010 independent state checks.
+Xu et al. (2024), Tables 3 and 5: exact 15-vector set and all eight path/arc-count rows reproduced.
+Niu et al. (2022), Table 2: both published vectors reproduced.
+CAT charging diagnostic: 13,122 positive-bound systems; 584,748 transitions; 44,322 positive-charge blocks; 47,556 distinct charges. All interval and trace assertions passed.
+Illustrative reliability: six budgets independently verified against all 5,184 states for each budget.
+All 36 manifest source-hash checks passed. All 24 archived result files match the original full-study files byte for byte. All 13 derived numerical and LaTeX tables regenerate byte for byte.
+Full-study audit: 11,325 scheduled jobs; 10,305 completed; 1,020 timeouts; zero errors, missing jobs or detected output disagreements among successful runs.
+Analysis verification environment: NetworkX 3.6.1, pandas 2.2.3, NumPy 2.3.5, Matplotlib 3.10.8. Original timing environment is recorded in the manifests and root README.

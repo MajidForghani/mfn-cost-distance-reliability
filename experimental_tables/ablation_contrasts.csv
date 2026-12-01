@@ -1,0 +1,37 @@
+change,method,reference,threshold,paired,speedup,wins,coverage_before,coverage_after
+Incremental verification,ab-fb-inc,ab-fb-dense,0.0,120,1.022408472796993,61,120,126
+Incremental verification,ab-fb-inc,ab-fb-dense,0.01,46,1.2192606338143286,45,120,126
+Incremental verification,ab-fb-inc,ab-fb-dense,0.1,28,1.2625737515706335,27,120,126
+Incremental verification,ab-fb-inc,ab-fb-dense,1.0,11,1.257431029823219,10,120,126
+CAT in place of FB,ab-cat-raw,ab-fb-inc,0.0,126,1.1597795481375561,86,126,126
+CAT in place of FB,ab-cat-raw,ab-fb-inc,0.01,52,1.3945717429792828,48,126,126
+CAT in place of FB,ab-cat-raw,ab-fb-inc,0.1,31,1.5524801847023593,30,126,126
+CAT in place of FB,ab-cat-raw,ab-fb-inc,1.0,17,1.869391617439123,17,126,126
+Q in place of CAT (raw),ab-q-inc,ab-cat-raw,0.0,126,1.0568659325336418,116,126,126
+Q in place of CAT (raw),ab-q-inc,ab-cat-raw,0.01,52,1.0465548907765057,48,126,126
+Q in place of CAT (raw),ab-q-inc,ab-cat-raw,0.1,31,1.0340159951054297,27,126,126
+Q in place of CAT (raw),ab-q-inc,ab-cat-raw,1.0,17,1.029295912687562,16,126,126
+Exact reductions,ab-cat-bound,ab-cat-raw,0.0,126,5.533371828469685,93,126,142
+Exact reductions,ab-cat-bound,ab-cat-raw,0.01,27,1.7364866729631065,19,126,142
+Exact reductions,ab-cat-bound,ab-cat-raw,0.1,19,1.6716043647337264,13,126,142
+Exact reductions,ab-cat-bound,ab-cat-raw,1.0,10,1.134902963449727,8,126,142
+Direct path generation,ab-cat-path,ab-cat-bound,0.0,142,1.5832247561162671,82,142,142
+Direct path generation,ab-cat-path,ab-cat-bound,0.01,35,1.0165876340844062,17,142,142
+Direct path generation,ab-cat-path,ab-cat-bound,0.1,24,1.004431113343765,11,142,142
+Direct path generation,ab-cat-path,ab-cat-bound,1.0,13,0.9991183106304196,6,142,142
+Selective minimality,our-cat,ab-cat-path,0.0,65,1.4393157498488869,33,65,66
+Selective minimality,our-cat,ab-cat-path,0.01,11,4.318675547659303,8,65,66
+Selective minimality,our-cat,ab-cat-path,0.1,7,3.3540830215850614,5,65,66
+Selective minimality,our-cat,ab-cat-path,1.0,1,17.49373625522064,1,65,66
+Q in place of CAT (full),ab-q-full,our-cat,0.0,143,1.026590892533421,114,143,143
+Q in place of CAT (full),ab-q-full,our-cat,0.01,35,1.0435144495271014,33,143,143
+Q in place of CAT (full),ab-q-full,our-cat,0.1,23,1.0334586973596882,22,143,143
+Q in place of CAT (full),ab-q-full,our-cat,1.0,11,1.0287804574341568,11,143,143
+Recursive reductions,ab-rec-reduced,ab-rec-raw,0.0,146,3.606531989741497,101,146,149
+Recursive reductions,ab-rec-reduced,ab-rec-raw,0.01,32,2.237676809585744,22,146,149
+Recursive reductions,ab-rec-reduced,ab-rec-raw,0.1,19,1.4893738996184716,12,146,149
+Recursive reductions,ab-rec-reduced,ab-rec-raw,1.0,10,1.1851426341072504,6,146,149
+Remaining-cost bound,our-rec,ab-rec-reduced,0.0,149,1.3165060611521393,74,149,149
+Remaining-cost bound,our-rec,ab-rec-reduced,0.01,28,1.8323202829619238,15,149,149
+Remaining-cost bound,our-rec,ab-rec-reduced,0.1,19,1.804641910661005,8,149,149
+Remaining-cost bound,our-rec,ab-rec-reduced,1.0,10,1.88347095157744,3,149,149

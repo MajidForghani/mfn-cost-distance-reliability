@@ -1,0 +1,11 @@
+suite,level,planned,known,empty,median,maximum
+joint_dag,tight,124,124,88,0.0,6
+joint_dag,witness,89,89,0,1.0,16
+joint_dag,witness-to-relaxed-max-1/4,120,120,0,23.0,199692
+joint_dag,witness-to-relaxed-max-2/4,120,116,0,69.0,555235
+joint_dag,witness-to-relaxed-max-3/4,120,116,0,98.5,604346
+general,tight,55,55,40,0.0,3
+general,witness,40,40,0,1.0,5
+general,witness-to-relaxed-max-1/4,53,45,0,26.0,1565
+general,witness-to-relaxed-max-2/4,53,45,0,83.0,9831
+general,witness-to-relaxed-max-3/4,53,44,0,102.5,6750

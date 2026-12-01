@@ -1,0 +1,4 @@
+study,cases,jobs,ok,timeout,error,missing,unsolved_cases,one_successful_method,below_10ms,batched,parent_hours
+main,1041,5970,5562,408,0,0,37,12,3604,3609,8.685576671583314
+ablation,156,5148,4536,612,0,0,7,0,3172,3175,11.89780652294401
+generators,23,207,207,0,0,0,0,0,129,129,0.04871238819446363

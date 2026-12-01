@@ -1,0 +1,30 @@
+{
+  "timing_protocol": "v2: first <10ms, target 150ms measured solve time, max 256 fresh solves; mean within batch",
+  "study": "main",
+  "profile": "full",
+  "repeats": 1,
+  "timeout": 60.0,
+  "seed": 20261126,
+  "topology_reps": null,
+  "methods": null,
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "networkx": "3.6.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "cpu_count": 12,
+  "plan_digest": "130b575561366846d3a255e54c3fd1e8f5fb4d4332e523f965951f6c898639f6",
+  "code": {
+    "algorithms.py": "34af02f49127bb0d318ffe5b2e87c456f9917a1325314ffb70b53d830d6fa6fb",
+    "cat_generator.py": "a40e542e7cb2529505448d22e52218573170de920343df28de606cbd129cb280",
+    "generators.py": "d04f388e83d65421b8f00b7d06836fd776760878d6bff311bb252f77910d11e1",
+    "instances.py": "a27aa5b276c81d11c36604b0ac49e964af83c25e0facbaffd753369618fb9348",
+    "niu22.py": "6c3fdea743d3e0f4b1397871e298fea0ddf1d50f0ea817819598cde453f3c63e",
+    "reduced_solver.py": "a2d600b470e61aa7b95e647067651ba9253c3c5a020a6ea9b5663323e0e12eef",
+    "run.py": "84538a25de9111e003d3792c23fb76e1b96037dcefcab9ce205d9d7e4d62d4b0",
+    "selftest.py": "9ff8f7fc42a4c1696d35844c6ee0fb0290305e17dcbc4be8215c3eda69476b95",
+    "summarize.py": "38c4874c1e9c9632e34003f294755d90613a4afb3ed8eab843f01c6110324d51",
+    "verify_benchmark.py": "3e3643a6dc4d490724d1055246ce2e3d73f38f603976dae0991565de47aa132c",
+    "verify_cat.py": "9cb0d97d915f20346e55982c05c3c855a88aadea56f149906d9891b3403f280a",
+    "verify_reductions.py": "ea1c18c8d16039d0fbb944b1d5a8940f1bbb3d809a555eb58ae3617ae77b2505"
+  }
+}
